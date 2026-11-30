@@ -12,6 +12,7 @@
 
 ### Added
 - PHPUnit regression tests for the Team schema (`composer test`). PHPUnit dev dependency updated to `^10.5`.
+- Sentry release workflow (TO-271). Tour Operator reports this plugin's errors from developers' local sites with the release `to-team@<version>+<short commit>`. Each push now creates that release in the `tour-operator-server` and `tour-operator-frontend` projects, with linked commits for suspect commits and source maps for `build/`. `SENTRY_SOURCEMAPS=1 npm run build` writes hidden source maps without changing the built JavaScript. The workflow skips itself until the `TO_EXTENSIONS_ACTIONS` secret is set.
 
 ## [[2.2]](https://github.com/lightspeeddevelopment/to-team/releases/tag/2.2) - 2026-07-29
 
